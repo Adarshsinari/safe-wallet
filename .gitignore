@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+wallet.db
+wallet.db-shm
+wallet.db-wal
+.pytest_cache/
